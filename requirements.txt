@@ -1,0 +1,7 @@
+gigachat 
+python-dotenv
+colorama
+certifi
+aiogram>=3.0.0
+requests
+urllib3
